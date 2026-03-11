@@ -1,0 +1,31 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink: #0d0d1a;
+  --ink-soft: #2a2a3d;
+  --surface: #f7f6f2;
+  --surface-2: #eeecea;
+  --accent: #e84040;
+  --accent-soft: #ff6b6b;
+  --gold: #c8922a;
+  --muted: #8a8799;
+  --border: rgba(13,13,26,.12);
+  --radius: 4px;
+  --font-head: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--surface);
+  color: var(--ink);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--surface-2); }
+::-webkit-scrollbar-thumb { background: var(--muted); border-radius: 3px; }
